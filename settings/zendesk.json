@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "Zendesk",
-  "description": "Sync customers and their orders to Zendesk users, and open tickets for failed payments, cancellations, refunds and returns. In Zendesk Admin Center → Apps and integrations → APIs → OAuth clients, add a confidential client and copy its identifier and secret.",
+  "description": "In Zendesk Admin Center → Apps and integrations → APIs → OAuth clients, add a confidential client and copy its identifier and secret.",
   "actions": [
     {
       "id": "test_connection",
@@ -46,7 +46,7 @@
       "label": "Zendesk subdomain",
       "type": "short_text",
       "required": true,
-      "description": "The first part of your Zendesk address, e.g. acme for acme.zendesk.com"
+      "description": "e.g. acme for acme.zendesk.com"
     },
     {
       "type": "field_row",
@@ -56,8 +56,7 @@
           "label": "OAuth client identifier",
           "type": "short_text",
           "required": true,
-          "admin_span": 2,
-          "description": "The client's Identifier in Zendesk Admin Center → Apps and integrations → APIs → OAuth clients"
+          "admin_span": 2
         },
         {
           "id": "client_secret",
@@ -74,21 +73,19 @@
       "label": "Enabled",
       "type": "boolean",
       "ui": "toggle",
-      "default": true,
-      "description": "Turns off everything the app sends to Zendesk without uninstalling it"
+      "default": true
     },
     {
       "type": "field_group",
       "label": "Customers",
-      "description": "Swell customers become Zendesk users, matched by their Swell account ID and email.",
+      "description": "Customers are matched to Zendesk users by Swell account ID and email.",
       "fields": [
         {
           "id": "sync_customers",
           "label": "Sync customer accounts",
           "type": "boolean",
           "ui": "toggle",
-          "default": true,
-          "description": "Creates or updates a Zendesk user when a customer account is created or changed"
+          "default": true
         },
         {
           "id": "order_context",
@@ -105,15 +102,14 @@
           "default": 5,
           "min": 1,
           "max": 10,
-          "admin_span": 2,
-          "description": "Number of latest orders in the Recent orders field"
+          "admin_span": 2
         }
       ]
     },
     {
       "type": "field_group",
       "label": "Tickets",
-      "description": "Opens a Zendesk ticket for the customer when one of these happens. The ticket starts with an internal note, so the app doesn't email the customer; your Zendesk triggers still apply.",
+      "description": "Each ticket starts with an internal note, so the app doesn't email the customer; your Zendesk triggers still apply.",
       "fields": [
         {
           "type": "field_row",
@@ -199,7 +195,7 @@
           "id": "ticket_group_id",
           "label": "Group ID",
           "type": "short_text",
-          "description": "Zendesk group that gets the tickets. Empty: your default group."
+          "description": "Empty: your default group"
         }
       ]
     }

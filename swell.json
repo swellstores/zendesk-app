@@ -13,28 +13,28 @@
 	],
 	"images": [
 		{
-			"id": "settings",
-			"title": "Connected with an OAuth client",
-			"description": "Enter your Zendesk subdomain and a confidential OAuth client, then test the connection.",
-			"image_src": "assets/screenshots/1-settings.png"
+			"id": "cover",
+			"title": "Zendesk for Swell",
+			"description": "Your Swell customers and their orders in Zendesk, and a ticket when an order needs attention.",
+			"image_src": "assets/screenshots/1-cover.png"
 		},
 		{
-			"id": "customers",
-			"title": "Customers and orders in Zendesk",
-			"description": "Every Swell customer is a Zendesk user, with their order history next to each ticket.",
-			"image_src": "assets/screenshots/2-customers.png"
+			"id": "how-it-works",
+			"title": "When an order needs your support team",
+			"description": "Failed payments, cancellations, full refunds and returns can each open a Zendesk ticket with the order's details.",
+			"image_src": "assets/screenshots/2-how-it-works.png"
 		},
 		{
-			"id": "tickets",
-			"title": "Tickets when something goes wrong",
-			"description": "Failed payments, cancellations, refunds and returns open a ticket for the customer.",
-			"image_src": "assets/screenshots/3-tickets.png"
+			"id": "tickets-on-the-order",
+			"title": "Find the ticket from the order",
+			"description": "A Zendesk tab on each order shows the links to its payment, cancellation, refund and return tickets.",
+			"image_src": "assets/screenshots/3-tickets-on-the-order.png"
 		},
 		{
-			"id": "import",
-			"title": "Bring in every customer",
-			"description": "Create the Zendesk user fields, then import existing customers from the Actions menu.",
-			"image_src": "assets/screenshots/4-import.png"
+			"id": "ticket-settings",
+			"title": "You choose what opens a ticket",
+			"description": "Turn each event on or off, and set the priority, tags and group of new tickets.",
+			"image_src": "assets/screenshots/4-ticket-settings.png"
 		}
 	]
 }
